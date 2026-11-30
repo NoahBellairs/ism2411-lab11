@@ -70,7 +70,7 @@ dict3 = {"name": "Anthony", "tier": "bronze"}
 customers = [dict1, dict2, dict3]
 
 for c in customers:
-    tier = c.get("tier", "bronze")
+    tier = c.get("tier")
     discount_amount = 300 * tier_discounts.get(tier, 0)
     print(f"{c['name']} {tier} ${discount_amount:.2f}")
 
